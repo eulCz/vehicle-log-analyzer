@@ -1,0 +1,6 @@
+[2026-03-19 09:00:01] [INFO] [Camera] Frame capture started
+[2026-03-19 09:00:03] [WARNING] [Lidar] Reflection noise detected
+[2026-03-19 09:00:07] [ERROR] [Lidar] Calibration failed
+[2026-03-19 09:00:10] [INFO] [Radar] Data stream stable
+[2026-03-19 09:00:13] [ERROR] [Network] Sensor connection timeout
+bad malformed line here

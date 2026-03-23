@@ -1,0 +1,5 @@
+[2026-03-19 08:00:01] [INFO] [Camera] Camera initialized successfully
+[2026-03-19 08:00:05] [WARNING] [Radar] Signal strength dropped below threshold
+[2026-03-19 08:00:10] [ERROR] [Lidar] Calibration failed
+[2026-03-19 08:00:12] [WARNING] [Radar] Signal strength dropped below threshold
+[2026-03-19 08:00:15] [ERROR] [Network] Sensor connection timeout
